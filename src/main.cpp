@@ -16,10 +16,10 @@ class $modify(UHDAppDelegate, AppDelegate) {
 
 class $modify(UHDGameManager, GameManager) {
     void setTextureQuality(TextureQuality quality) {
-        GameManager::setTextureQuality(TextureQuality::kTextureQualityHigh);
+        GameManager::setTextureQuality(TextureQuality::High);
     }
 
     TextureQuality getTextureQuality() {
-        return TextureQuality::kTextureQualityHigh;
+        return TextureQuality::High;
     }
 };
