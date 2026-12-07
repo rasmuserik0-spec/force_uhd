@@ -1,0 +1,13 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "user.force-uhd",
+	"name": "Force Ultra HD",
+	"developer": "You",
+	"description": "Forces the game to use the -uhd texture quality at the correct 4x scale on mobile.",
+	"early-load": true
+}
